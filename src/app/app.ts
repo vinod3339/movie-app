@@ -5,6 +5,10 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.html',
+  // template: `
+  //    <main>
+  //      <h1>Movie-App</h1>
+  //    </main>`,
   styleUrl: './app.css'
 })
 export class App {
