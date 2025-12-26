@@ -1,14 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { MovieTitle } from './movie-title/movie-title';
+import { MovieCard } from './movie-card/movie-card';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [MovieTitle, MovieCard],
   templateUrl: './app.html',
-  // template: `
-  //    <main>
-  //      <h1>Movie-App</h1>
-  //    </main>`,
   styleUrl: './app.css'
 })
 export class App {
